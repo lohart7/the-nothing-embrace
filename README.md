@@ -10,6 +10,10 @@ The Nothing Embrace is my answer to that question. I designed a landing page for
 
 **Project stage:** Working prototype · **My role:** Concept, creative direction, copy review and AI-assisted prototyping
 
+**[Design evolution · How the moth moved off the logo](design-evolution.md)**
+
+See the first moodboard, three AI-assisted logo studies and the details that made it into the prototype.
+
 ## Two ways in
 
 The first screen offers two choices. **Come in** takes visitors to the idea behind the community. **See if this feels familiar** takes them to short descriptions of experiences they might recognize. Both let visitors explore before deciding whether to participate.
