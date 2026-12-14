@@ -1,6 +1,8 @@
 # The Nothing Embrace
 
-*Acceptance without performance.*
+![The Nothing Embrace on a forest green background with a botanical crescent and two invitations, “Come in” and “See if this feels familiar”](preview.webp)
+
+*Opening screen mockup · Acceptance without performance.*
 
 How do you invite someone into a community without making them feel like they have to introduce themselves, participate immediately or turn a hobby into a side hustle?
 
